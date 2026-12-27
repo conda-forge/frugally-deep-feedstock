@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: frugally-deep
-  version: "0.21.2"
+  version: "0.21.3"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/Dobiasd/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 0260dc43ab9865af2321368408f23df8ec8e3002d16ac6ca537c50b341e78a73
+  sha256: 1c6b38bcaca6f80e2baba2c070d12ece5ed3f2bc7fcb2fec5af629d8e7d16c39
 
 build:
   number: 0
